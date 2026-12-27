@@ -1,5 +1,11 @@
 # GTM PC
 
+## [⬇ Скачать GTM PC 0.22.0-beta.1 для Windows 10/11 x64](<https://media.githubusercontent.com/media/73skrxll-cmd/LAGOPHONE/windows-portable-0.22.0-beta.1/GTM-PC-Windows-x64.zip>)
+
+**Portable · ZIP · 128 МБ.** Распакуйте архив и запустите `GTM-PC-Portable-0.22.0-beta.1-x64.exe`. Установка не требуется.
+
+[Страница релиза и SHA-256](https://github.com/73skrxll-cmd/LAGOPHONE/releases/tag/windows-portable-0.22.0-beta.1) · [Все версии](https://github.com/73skrxll-cmd/LAGOPHONE/releases)
+
 <p align="center"><img src="assets/brand.svg" width="112" alt="GTM PC"/><br/><strong>Get The Most of PC</strong></p>
 
 Настольное приложение для Windows 10/11 x64: сведения о ПК и мониторинг оптимизации, автоматические профили настройки Windows с откатом, каталог приложений и официальная поддержка драйверов. React + TypeScript + Electron + Windows PowerShell 5.1.
@@ -89,15 +95,10 @@
 
 Перед обновлением закройте прежнюю версию. После установки проверьте **GTM PC 0.13.0** внизу боковой панели. Выбранные игры, история и прежние настройки сохраняются.
 
-## Скачать последнюю версию
+## Скачать GTM PC
 
-### [⬇ Скачать последнюю версию GTM PC для Windows](https://github.com/73skrxll-cmd/LAGOPHONE/releases/latest)
-
-**[Скачать установщик](https://github.com/73skrxll-cmd/LAGOPHONE/releases/latest/download/GTM-PC-Setup-x64.exe)** · **[Скачать Portable без установки](https://github.com/73skrxll-cmd/LAGOPHONE/releases/latest/download/GTM-PC-Portable-x64.exe)**
-
-- **Установщик** — установка для текущего пользователя с ярлыками в меню «Пуск» и на рабочем столе. Удаление — через список приложений Windows.
-- **Portable** — один EXE для запуска без установки; runtime распаковывается во временную папку.
-- **SHA256SUMS.txt** в релизе — контрольные суммы обоих EXE.
+- **[Portable 0.22.0-beta.1 для Windows x64](https://media.githubusercontent.com/media/73skrxll-cmd/LAGOPHONE/windows-portable-0.22.0-beta.1/GTM-PC-Windows-x64.zip)** — распакуйте ZIP и запустите EXE. [Описание выпуска и контрольная сумма](https://github.com/73skrxll-cmd/LAGOPHONE/releases/tag/windows-portable-0.22.0-beta.1).
+- [Установщик предыдущей версии 0.21.2-beta.1](https://github.com/73skrxll-cmd/LAGOPHONE/releases/download/windows-78-1/GTM-PC-Setup-x64.exe) — установка с ярлыками в меню «Пуск» и на рабочем столе. [Контрольные суммы предыдущей версии](https://github.com/73skrxll-cmd/LAGOPHONE/releases/download/windows-78-1/SHA256SUMS.txt).
 
 **Node.js, npm и START-WINDOWS.cmd пользователю не нужны.** При применении или откате профиля Windows отдельно запросит права администратора (UAC). EXE пока без цифровой подписи.
 
